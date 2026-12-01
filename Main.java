@@ -28,7 +28,7 @@ public class Main{
 
         Index collIndex = new Index();
         collIndex.indexCollection();;
-        */
+        
 
         CompteBancaire compte = new CompteBancaire("Massinissa", 1000);
         compte.deposer(2500);
@@ -39,6 +39,7 @@ public class Main{
         }else{
             System.out.println("Votre solde est insuffisant!");
         }
+        */
 
         
 
